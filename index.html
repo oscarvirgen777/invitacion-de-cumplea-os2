@@ -1,513 +1,270 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-<meta http-equiv="Pragma" content="no-cache">
-<meta http-equiv="Expires" content="0">
-<title>Nico & Nathi | Nos casamos</title>
-<meta name="theme-color" content="#1A2E4A">
-<meta name="description" content="12 de diciembre de 2026 · Te invitamos a nuestra boda">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pufy | Mi cumpleaños número 14 🐶</title>
+<meta name="theme-color" content="#F6B85B">
+<meta name="description" content="¡Pufy cumple 14 años! Ven a celebrar conmigo.">
+
+<meta property="og:title" content="¡Pufy cumple 14 años!">
+<meta property="og:description" content="14 de junio de 2027 · Casa de Ale Virgen">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Nico & Nathi | Nos casamos">
-<meta property="og:description" content="12 de diciembre de 2026 · Te invitamos a nuestra boda">
-<meta property="og:image" content="https://nicoynathi.com/assets/images/og-preview.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:url" content="https://nicoynathi.com/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nico & Nathi | Nos casamos">
-<meta name="twitter:description" content="12 de diciembre de 2026 · Te invitamos a nuestra boda">
-<meta name="twitter:image" content="https://nicoynathi.com/assets/images/og-preview.jpg">
+<meta property="og:image" content="https://TU-DOMINIO.com/imagenes/pufy14.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=35">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
+<!-- BIENVENIDA -->
 <div id="loader">
-  <div id="loaderLoading" class="loader-loading"><span>Cargando invitación...</span></div>
-  <button id="enterButton" class="enter-button" type="button">
-    <img src="assets/icons/crest-nn.png?v=2" alt="" class="enter-crest">
-    <span class="enter-names script-accent">Nico &amp; Nathi</span>
-    <span class="enter-cta">Toca para comenzar</span>
-  </button>
+  <div class="welcome-card">
+    <div class="welcome-paw">🐾</div>
+    <img src="imagenes/pufy14.jpg" alt="Pufy" class="welcome-photo">
+    <h1>¡Hola, soy Pufy!</h1>
+    <p>¡Estás invitado a mi cumpleaños número 14!</p>
+    <button id="enterButton">Entrar a mi fiesta 🎉</button>
+  </div>
 </div>
 
+<!-- NAVEGACIÓN -->
 <nav id="navbar">
-  <div class="nav-inner">
-    <a href="#hero" class="nav-logo">N&nbsp;&amp;&nbsp;N</a>
-    <button id="navToggle" class="nav-toggle" aria-label="Abrir menú">
-      <span></span><span></span><span></span>
-    </button>
-    <ul id="navLinks" class="nav-links">
-      <li><a href="#evento" class="nav-link">Lugar</a></li>
-      <li><a href="#itinerario" class="nav-link">Itinerario</a></li>
-      <li><a href="#regalos" class="nav-link">Regalos</a></li>
-      <li><a href="#vestimenta" class="nav-link">Vestimenta</a></li>
-      <li><a href="#playlist" class="nav-link">Playlist</a></li>
-      <li><a href="#rsvp" class="nav-link nav-cta">Si voy!</a></li>
-      <li><a href="#contacto" class="nav-link">Contacto</a></li>
-      <li><a href="#faq" class="nav-link">FAQ</a></li>
-    </ul>
-  </div>
+  <a href="#hero" class="logo">🐾 PUFY</a>
+  <button id="navToggle" aria-label="Abrir menú">☰</button>
+  <ul id="navLinks">
+    <li><a href="#evento">Mi fiesta</a></li>
+    <li><a href="#itinerario">Actividades</a></li>
+    <li><a href="#galeria">Mis fotos</a></li>
+    <li><a href="#regalos">Regalitos</a></li>
+    <li><a href="#rsvp">Confirmar</a></li>
+  </ul>
 </nav>
 
+<!-- PORTADA -->
 <header id="hero">
-  <img class="hero-media" src="assets/images/hero-poster.jpg?v=2" alt="Nico & Nathi">
-  <div class="hero-overlay"></div>
   <div class="hero-content">
-    <p class="eyebrow reveal">¡Nos casamos!</p>
-    <h1 class="script-accent reveal" data-delay="1">Nico &amp; Nathi</h1>
-    <p class="hero-date reveal" data-delay="2" id="weddingDateLabel">12 de diciembre de 2026</p>
+    <span class="eyebrow">¡Una celebración muy especial!</span>
+    <h2>¡Pufy cumple 14 años!</h2>
+    <p>Quiero celebrar contigo un día lleno de amor, diversión y muchas patitas.</p>
 
-    <div class="countdown reveal" data-delay="3" id="countdown">
-      <div class="countdown-item"><span id="cd-days">00</span><small>días</small></div>
-      <div class="countdown-item"><span id="cd-hours">00</span><small>horas</small></div>
-      <div class="countdown-item"><span id="cd-mins">00</span><small>min</small></div>
-      <div class="countdown-item"><span id="cd-secs">00</span><small>seg</small></div>
+    <div class="hero-photo-frame">
+      <img src="imagenes/pufy14.jpg" alt="El cumpleañero Pufy">
     </div>
-  </div>
 
-  <a href="#evento" class="scroll-cue">
-    <span>Ver invitación</span>
-    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 16 4 8h16z" fill="currentColor"/></svg>
-  </a>
+    <div class="date-pill">🎂 14 DE JUNIO DE 2027</div>
+
+    <div class="countdown" id="countdown">
+      <div><strong id="cd-days">00</strong><span>DÍAS</span></div>
+      <div><strong id="cd-hours">00</strong><span>HORAS</span></div>
+      <div><strong id="cd-mins">00</strong><span>MINUTOS</span></div>
+      <div><strong id="cd-secs">00</strong><span>SEGUNDOS</span></div>
+    </div>
+
+    <a href="#evento" class="main-button">Ver mi invitación 🐾</a>
+  </div>
 </header>
 
-<button id="musicToggle" class="music-toggle" aria-label="Reproducir música">
-  <svg id="iconPlay" viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
-  <svg id="iconPause" viewBox="0 0 24 24" width="18" height="18" style="display:none"><path d="M6 5h4v14H6zm8 0h4v14h-4z" fill="currentColor"/></svg>
-</button>
-<audio id="bgAudio" preload="auto">
+<!-- MÚSICA -->
+<audio id="bgAudio" loop preload="auto">
   <source src="assets/audio/background-song.mp3" type="audio/mpeg">
 </audio>
 
-<canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+<button id="musicToggle" class="music-toggle" aria-label="Activar música">
+  ♫
+</button>
+<!-- PRESENTACIÓN -->
+<section class="section intro" id="evento">
+  <span class="section-emoji">🐶</span>
+  <h2>¡Estás invitado a mi fiesta!</h2>
+  <p>
+    ¡Mis humanos están preparando una celebración increíble!
+    Habrá juegos, comida, pastel, fotografías y muchas sorpresas.
+    ¡No puedes faltar!
+  </p>
 
-<!--
-<section id="historia" class="section split reveal-group">
-  <div class="split-media reveal">
-    <img src="assets/images/pareja-historia.jpg" alt="Nico & Nathi" loading="lazy">
-  </div>
-  <div class="split-text">
-    <span class="icon-badge icon-badge-img reveal">
-      <img src="assets/icons/historia.png" alt="Nuestra historia">
-    </span>
-    <h2 class="reveal">Nuestra historia</h2>
-    <p class="reveal">Cuenta acá cómo se conocieron: el lugar, el momento, esa primera conversación que lo cambió todo.</p>
-    <p class="reveal">Sigue con cómo fue creciendo la relación, los viajes, los proyectos juntos, y por qué decidieron dar este paso.</p>
-  </div>
-</section>
--->
+  <div class="info-grid">
+    <article class="info-card">
+      <span>📅</span>
+      <h3>¿Cuándo?</h3>
+      <p>Lunes 14 de junio de 2027</p>
+    </article>
 
+    <article class="info-card">
+      <span>📍</span>
+      <h3>¿Dónde?</h3>
+      <p>Casa de Ale Virgen</p>
+    </article>
 
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">&times;</button>
-  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Foto anterior">&#10094;</button>
-  <div class="lightbox-content" id="lightboxContent"></div>
-  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Foto siguiente">&#10095;</button>
-</div>
-
-<section id="evento" class="section alt-bg">
-  <div class="section-heading reveal">
-    <span class="icon-badge icon-badge-img">
-      <img src="assets/icons/ubicacion.png" alt="Ubicación">
-    </span>
-    <h2>Detalles del evento</h2>
-  </div>
-
-  <div class="cards-row">
-    <div class="event-card reveal">
-      <div class="event-card-img" style="background-image:url('assets/images/recepcion.jpg'); background-position: center bottom;"></div>
-      <h3>Fundo El Castillo</h3>
-      <p class="event-meta"><span class="clock">🕒</span> 17:30 horas</p>
-      <a class="btn btn-outline" href="https://maps.app.goo.gl/YhXWKvpAQYsGJaVS9" target="_blank" rel="noopener">Google Maps</a>
-    </div>
+    <article class="info-card">
+      <span>🎂</span>
+      <h3>¿Qué celebramos?</h3>
+      <p>¡Mis 14 añitos!</p>
+    </article>
   </div>
 
-  <p class="fine-print reveal">Tu puntualidad es muy importante para nosotros</p>
+  <a class="main-button"
+     href="https://maps.app.goo.gl/FoxU8VF5WzKEuDqT7"
+     target="_blank" rel="noopener">
+    Ver ubicación 📍
+  </a>
+  <p class="small-note">La ubicación puede necesitar un enlace de Maps más preciso.</p>
 </section>
 
-<section id="itinerario" class="section">
-  <div class="section-heading reveal">
-    <span class="icon-badge icon-badge-img">
-      <img src="assets/icons/itinerario.png?v=2" alt="Itinerario">
-    </span>
-    <h2>Itinerario</h2>
+<!-- GALERÍA ACTUALIZADA -->
+<section class="section gallery-section" id="galeria">
+  <span class="section-emoji">📸</span>
+  <h2>Mi álbum de recuerdos</h2>
+  <p>
+    ¡14 años llenos de aventuras, travesuras y muchísimo amor!
+    Estas son algunas de mis mejores fotografías.
+  </p>
+
+  <div class="gallery">
+
+    <img src="imagenes/pufy.jpg" alt="Pufy" loading="lazy">
+
+    <img src="imagenes/pufy2.jpg" alt="Pufy jugando" loading="lazy">
+
+    <img src="imagenes/pufy3.jpg" alt="Pufy descansando" loading="lazy">
+
+    <img src="imagenes/pufy4.jpg" alt="Pufy feliz" loading="lazy">
+
+    <img src="imagenes/pufy5.jpg" alt="Pufy disfrutando" loading="lazy">
+
+    <img src="imagenes/pufy6.jpg" alt="Pufy de paseo" loading="lazy">
+
+    <img src="imagenes/pufy7.jpg" alt="Pufy en casa" loading="lazy">
+
+    <img src="imagenes/pufy8.jpg" alt="Pufy posando" loading="lazy">
+
+    <img src="imagenes/pufy9.jpg" alt="Pufy en un recuerdo especial" loading="lazy">
+
+    <img src="imagenes/pufy10.jpg" alt="Pufy en una aventura" loading="lazy">
+
+    <img src="imagenes/pufy11.jpg" alt="Pufy celebrando" loading="lazy">
+
+    <img src="imagenes/pufy14.jpg" alt="Pufy celebrando sus 14 años con su pastel" loading="lazy">
+
   </div>
 
-  <div class="timeline">
-    <div class="timeline-item reveal">
-      <div class="timeline-icon timeline-icon-img">
-        <img src="assets/icons/hitos/ceremonia.png" alt="">
-      </div>
-      <span class="timeline-time">17:30</span>
-      <strong>Ceremonia</strong>
-    </div>
-
-    <div class="timeline-connector" aria-hidden="true">
-      <span class="connector-line"></span>
-    </div>
-
-    <div class="timeline-item reveal">
-      <div class="timeline-icon timeline-icon-img">
-        <img src="assets/icons/hitos/cocktail.png" alt="">
-      </div>
-      <span class="timeline-time">19:00</span>
-      <strong>Cóctel</strong>
-    </div>
-
-    <div class="timeline-connector" aria-hidden="true">
-      <span class="connector-line"></span>
-    </div>
-
-    <div class="timeline-item reveal">
-      <div class="timeline-icon timeline-icon-img">
-        <img src="assets/icons/hitos/cena.png" alt="">
-      </div>
-      <span class="timeline-time">20:00</span>
-      <strong>Cena</strong>
-    </div>
-
-    <div class="timeline-connector" aria-hidden="true">
-      <span class="connector-line"></span>
-    </div>
-
-    <div class="timeline-item reveal">
-      <div class="timeline-icon timeline-icon-img">
-        <img src="assets/icons/hitos/fiesta.png" alt="">
-      </div>
-      <span class="timeline-time">22:00</span>
-      <strong>Fiesta</strong>
-    </div>
-
-    <div class="timeline-connector" aria-hidden="true">
-      <span class="connector-line"></span>
-    </div>
-
-    <div class="timeline-item reveal">
-      <div class="timeline-icon timeline-icon-img">
-        <img src="assets/icons/hitos/cierre.png" alt="">
-      </div>
-      <span class="timeline-time">03:30</span>
-      <strong>Fin de fiesta</strong>
-    </div>
-  </div>
+  <p class="small-note">
+    🐾 Cada fotografía guarda un recuerdo especial. ❤️
+  </p>
 </section>
 
-<section id="galeria-itinerario" class="section-carousel">
-  <div class="carousel-track">
-    <img src="assets/images/gallery/gallery-01.jpg" width="540" height="720" alt="Galería 1">
-    <img src="assets/images/gallery/gallery-02.jpg" width="576" height="720" alt="Galería 2">
-    <img src="assets/images/gallery/gallery-03.jpg" width="997" height="720" alt="Galería 3">
-    <img src="assets/images/gallery/gallery-04.jpg" width="540" height="720" alt="Galería 4">
-    <img src="assets/images/gallery/gallery-05.jpg" width="540" height="720" alt="Galería 5">
-    <img src="assets/images/gallery/gallery-06.jpg" width="540" height="720" alt="Galería 6">
-    <img src="assets/images/gallery/gallery-07.jpg" width="540" height="720" alt="Galería 7">
-    <img src="assets/images/gallery/gallery-08.jpg" width="540" height="720" alt="Galería 8">
-    <img src="assets/images/gallery/gallery-09.jpg" width="540" height="720" alt="Galería 9">
-    <img src="assets/images/gallery/gallery-10.jpg" width="540" height="720" alt="Galería 10">
-    <img src="assets/images/gallery/gallery-11.jpg" width="540" height="720" alt="Galería 11">
-    <img src="assets/images/gallery/gallery-12.jpg" width="540" height="720" alt="Galería 12">
-    <img src="assets/images/gallery/gallery-13.jpg" width="540" height="720" alt="Galería 13">
-    <img src="assets/images/gallery/gallery-14.jpg" width="540" height="720" alt="Galería 14">
-    <img src="assets/images/gallery/gallery-15.jpg" width="540" height="720" alt="Galería 15">
-    <img src="assets/images/gallery/gallery-31.jpg" width="540" height="720" alt="Galería 31">
-    <img src="assets/images/gallery/gallery-32.jpg" width="540" height="720" alt="Galería 32">
-    <img src="assets/images/gallery/gallery-33.jpg" width="480" height="720" alt="Galería 33">
-    <img src="assets/images/gallery/gallery-34.jpg" width="540" height="720" alt="Galería 34">
-    <img src="assets/images/gallery/gallery-35.jpg" width="540" height="720" alt="Galería 35">
-    <img src="assets/images/gallery/gallery-36.jpg" width="1087" height="720" alt="Galería 36">
-    <img src="assets/images/gallery/gallery-37.jpg" width="540" height="720" alt="Galería 37">
-    <img src="assets/images/gallery/gallery-38.jpg" width="540" height="720" alt="Galería 38">
-    <img src="assets/images/gallery/gallery-01.jpg" width="540" height="720" alt="Galería 1" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-02.jpg" width="576" height="720" alt="Galería 2" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-03.jpg" width="997" height="720" alt="Galería 3" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-04.jpg" width="540" height="720" alt="Galería 4" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-05.jpg" width="540" height="720" alt="Galería 5" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-06.jpg" width="540" height="720" alt="Galería 6" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-07.jpg" width="540" height="720" alt="Galería 7" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-08.jpg" width="540" height="720" alt="Galería 8" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-09.jpg" width="540" height="720" alt="Galería 9" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-10.jpg" width="540" height="720" alt="Galería 10" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-11.jpg" width="540" height="720" alt="Galería 11" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-12.jpg" width="540" height="720" alt="Galería 12" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-13.jpg" width="540" height="720" alt="Galería 13" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-14.jpg" width="540" height="720" alt="Galería 14" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-15.jpg" width="540" height="720" alt="Galería 15" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-31.jpg" width="540" height="720" alt="Galería 31" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-32.jpg" width="540" height="720" alt="Galería 32" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-33.jpg" width="480" height="720" alt="Galería 33" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-34.jpg" width="540" height="720" alt="Galería 34" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-35.jpg" width="540" height="720" alt="Galería 35" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-36.jpg" width="1087" height="720" alt="Galería 36" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-37.jpg" width="540" height="720" alt="Galería 37" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-38.jpg" width="540" height="720" alt="Galería 38" aria-hidden="true">
-  </div>
-</section>
+<!-- REGALOS -->
+<section class="section gifts" id="regalos">
+  <span class="section-emoji">🎁</span>
+  <h2>¿Quieres traerme un regalito?</h2>
+  <p>Tu compañía es mi mejor regalo, pero si quieres consentirme...</p>
 
-<section id="regalos" class="section alt-bg">
-  <div class="section-heading reveal">
-    <span class="icon-badge icon-badge-img">
-      <img src="assets/icons/regalos.png" alt="Regalos">
-    </span>
-    <h2>Regalos</h2>
-    <p>Para nosotros el mejor regalo son las experiencias compartidas. En vez de una lista tradicional, te invitamos a ser parte de las aventuras que soñamos vivir juntos.</p>
-  </div>
-
-  <div class="gift-widget reveal">
-    <div class="gift-grid">
-      <a class="gift-item accent-1" href="https://milistadenovios.cl/lista/nicoynathi" target="_blank" rel="noopener">
-        <span class="gift-icon">🌅</span>
-        <span class="gift-name">Amanecer en Meteora, Grecia</span>
-      </a>
-      <a class="gift-item accent-2" href="https://milistadenovios.cl/lista/nicoynathi" target="_blank" rel="noopener">
-        <span class="gift-icon">🛡️</span>
-        <span class="gift-name">Ver pelear a un gladiador en el Coliseo, Roma</span>
-      </a>
-      <a class="gift-item accent-3" href="https://milistadenovios.cl/lista/nicoynathi" target="_blank" rel="noopener">
-        <span class="gift-icon">🕌</span>
-        <span class="gift-name">Visita a la Mezquita Azul, Estambul Turquía</span>
-      </a>
-      <a class="gift-item accent-4" href="https://milistadenovios.cl/lista/nicoynathi" target="_blank" rel="noopener">
-        <span class="gift-icon">🎈</span>
-        <span class="gift-name">Paseo en globo en Capadocia: la revancha!</span>
-      </a>
+  <div class="gift-grid">
+    <div class="gift-card">
+      <span>🦴</span>
+      <h3>Premios</h3>
+      <p>Deliciosas sorpresitas.</p>
     </div>
-    <p class="fine-print">+ 47 experiencias más</p>
-    <div class="text-center">
-      <a class="btn btn-solid" href="https://milistadenovios.cl/lista/nicoynathi" target="_blank" rel="noopener">Ver lista completa</a>
+
+    <div class="gift-card">
+      <span>🎾</span>
+      <h3>Pelotitas</h3>
+      <p>Para jugar muchísimo.</p>
+    </div>
+
+    <div class="gift-card">
+      <span>🧸</span>
+      <h3>Juguetes</h3>
+      <p>Nuevos amigos para mí.</p>
+    </div>
+
+    <div class="gift-card">
+      <span>❤️</span>
+      <h3>Cariñitos</h3>
+      <p>¡Nunca son suficientes!</p>
     </div>
   </div>
 </section>
 
-<section id="vestimenta" class="section-fullbleed">
-  <div class="fb-media reveal">
-    <video src="assets/video/vestimenta.mp4" poster="assets/images/vestimenta-poster.jpg" muted loop playsinline autoplay preload="auto" class="fb-autoplay-video"></video>
-  </div>
-  <div class="fb-text">
-    <span class="icon-badge icon-badge-img reveal">
-      <img src="assets/icons/vestimenta.png" alt="Vestimenta">
-    </span>
-    <h2 class="reveal">Vestimenta</h2>
-    <p class="fb-subheading reveal">Formal</p>
-    <div class="dresscode reveal">
-      <div class="dresscode-block">
-        <h3 class="dresscode-label">Mujeres</h3>
-        <p>Vestidos largos en colores alegres y estampados inspirados en un jardín de verano. Texturas, vuelos y telas con movimiento son más que bienvenidos.</p>
-        <p class="dresscode-note">En lo posible, evita el negro, los tonos muy claros, el plateado y el dorado. <strong>El blanco está reservado para la novia.</strong></p>
-      </div>
-      <div class="dresscode-block">
-        <h3 class="dresscode-label">Hombres</h3>
-        <p>Traje completo o conjunto de blazer y pantalón, con camisa lisa. La corbata es opcional.</p>
-        <p class="dresscode-note">Azules, grises, beige, terracota, negro y tonos tierra son una excelente elección. Si optas por un traje de color, procura evitar los tonos verdes. Evitar zapatillas.</p>
-      </div>
-    </div>
+<!-- VESTIMENTA -->
+<section class="section dresscode" id="vestimenta">
+  <span class="section-emoji">🐕</span>
+  <h2>¡Código de vestimenta!</h2>
+
+  <div class="dress-card">
+    <h3>¡Ven cómodo y divertido!</h3>
+    <p>
+      Ponte tu mejor outfit para celebrar.
+      Si vienes acompañado de tu mascota, ¡también puede lucir
+      su mejor look perruno!
+    </p>
+    <p>Lo más importante es venir con muchas ganas de pasarla bien.</p>
   </div>
 </section>
 
-<section id="playlist" class="section-fullbleed">
-  <div class="fb-text">
-    <span class="icon-badge icon-badge-img reveal">
-      <img src="assets/icons/playlist.png" alt="Playlist">
-    </span>
-    <h2 class="reveal">Nuestra playlist</h2>
-    <p class="reveal">Ayúdanos a armar la playlist y sugiere tus imperdibles para la fiesta.</p>
+<!-- CONFIRMACIÓN -->
+<section class="section rsvp" id="rsvp">
+  <h2>¿Vienes a mi cumpleaños?</h2>
+  <p>¡Confirma tu asistencia para que mis humanos preparen todo!</p>
 
-    <div class="playlist-embed reveal">
-      <iframe title="Playlist de Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/7b5qBmpPyXwUHidc2g5shs?utm_source=generator" width="100%" height="480" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-    </div>
-    <a class="btn btn-solid reveal" href="https://open.spotify.com/playlist/7b5qBmpPyXwUHidc2g5shs?si=ckYqd59gRqmlNHrunKjw4w&utm_source=copy-link&pt=391d24725023e509ea124cd29c40f6ac&pi=WcScOdYcSh6v8" target="_blank" rel="noopener">Ir a playlist</a>
-  </div>
-  <div class="fb-media reveal">
-    <video src="assets/video/playlist-media.mp4" poster="assets/images/playlist-poster.jpg" muted loop playsinline autoplay preload="auto" class="fb-autoplay-video"></video>
-  </div>
-</section>
+  <form id="rsvpForm">
 
+    <label for="guestName">¿Cómo te llamas?</label>
+    <input
+      id="guestName"
+      type="text"
+      placeholder="Escribe tu nombre"
+      required
+    >
 
-<section id="rsvp" class="section rsvp-bg">
-  <div class="section-heading reveal">
-    <span class="icon-badge icon-badge-img">
-      <img src="assets/icons/rsvp.png?v=2" alt="Confirmación">
-    </span>
-    <h2>Confirma tu asistencia</h2>
-    <p id="rsvpDeadline">Por favor, confirma tu asistencia.</p>
-  </div>
+    <label for="guestAnswer">¿Podrás acompañarme?</label>
+    <select id="guestAnswer" required>
+      <option value="">Selecciona tu respuesta</option>
+      <option value="Sí, ahí estaré">¡Sí, ahí estaré!</option>
+      <option value="No podré asistir">No podré asistir</option>
+    </select>
 
-  <div class="rsvp-card reveal" id="rsvpCard">
-    <p class="rsvp-hint">Si fuiste invitado con +1, completa este formulario una vez por cada persona.</p>
-    <div class="rsvp-guest" data-guest="invitado">
-      <input type="text" class="rsvp-name-input" id="guestName" placeholder="Tu nombre" autocomplete="name" required>
-      <div class="rsvp-actions">
-        <button class="rsvp-btn" data-answer="si">Asistiré</button>
-        <button class="rsvp-btn" data-answer="no">No asistiré</button>
-      </div>
-    </div>
-    <div class="rsvp-extra-fields" id="rsvpExtraFields">
-      <div class="rsvp-field">
-        <label for="dietaryRestriction">Restricción alimentaria</label>
-        <input type="text" class="rsvp-text-input" id="dietaryRestriction" placeholder="Opcional">
-      </div>
-      <div class="rsvp-field">
-        <label for="funFact">Cuéntanos un dato curioso sobre ti.</label>
-        <p class="rsvp-field-hint">Puede ser un hobby, un talento oculto, un viaje inolvidable o cualquier dato entretenido.</p>
-        <textarea class="rsvp-text-input" id="funFact" placeholder="Tu respuesta" rows="2"></textarea>
-      </div>
-    </div>
-  </div>
+    <label for="guestMessage">¿Quieres dejarme un mensajito?</label>
+    <textarea
+      id="guestMessage"
+      rows="3"
+      placeholder="¡Feliz cumpleaños, Pufy!"
+    ></textarea>
 
-  <div class="text-center">
-    <button class="btn btn-solid reveal" id="confirmRsvp">
-      <span class="btn-label">Confirmar asistencia</span>
-      <svg class="btn-check" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+    <button type="submit" class="main-button">
+      Enviar confirmación 🐾
     </button>
-    <p class="fine-print" id="rsvpStatus" style="min-height: 1.2em;"></p>
-  </div>
+
+    <p id="rsvpStatus" role="status"></p>
+
+  </form>
 </section>
 
-<div class="rsvp-confirm-modal" id="rsvpConfirmModal">
-  <div class="rsvp-confirm-box">
-    <img src="assets/icons/rsvp.png?v=2" alt="" class="rsvp-confirm-icon">
-    <svg class="rsvp-confirm-check" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-    <p id="rsvpConfirmText">Respuesta recibida</p>
-  </div>
-</div>
-
-<section id="galeria-playlist" class="section-carousel">
-  <div class="carousel-track">
-    <img src="assets/images/gallery/gallery-16.jpg" width="540" height="720" alt="Galería 16">
-    <img src="assets/images/gallery/gallery-17.jpg" width="540" height="720" alt="Galería 17">
-    <img src="assets/images/gallery/gallery-18.jpg" width="540" height="720" alt="Galería 18">
-    <img src="assets/images/gallery/gallery-19.jpg" width="540" height="720" alt="Galería 19">
-    <img src="assets/images/gallery/gallery-20.jpg" width="540" height="720" alt="Galería 20">
-    <img src="assets/images/gallery/gallery-21.jpg" width="540" height="720" alt="Galería 21">
-    <img src="assets/images/gallery/gallery-22.jpg" width="540" height="720" alt="Galería 22">
-    <img src="assets/images/gallery/gallery-23.jpg" width="540" height="720" alt="Galería 23">
-    <img src="assets/images/gallery/gallery-24.jpg" width="540" height="720" alt="Galería 24">
-    <img src="assets/images/gallery/gallery-25.jpg" width="540" height="720" alt="Galería 25">
-    <img src="assets/images/gallery/gallery-26.jpg" width="540" height="720" alt="Galería 26">
-    <img src="assets/images/gallery/gallery-27.jpg" width="540" height="720" alt="Galería 27">
-    <img src="assets/images/gallery/gallery-28.jpg" width="540" height="720" alt="Galería 28">
-    <img src="assets/images/gallery/gallery-29.jpg" width="540" height="720" alt="Galería 29">
-    <img src="assets/images/gallery/gallery-30.jpg" width="540" height="720" alt="Galería 30">
-    <img src="assets/images/gallery/gallery-39.jpg" width="540" height="720" alt="Galería 39">
-    <img src="assets/images/gallery/gallery-40.jpg" width="540" height="720" alt="Galería 40">
-    <img src="assets/images/gallery/gallery-41.jpg" width="540" height="720" alt="Galería 41">
-    <img src="assets/images/gallery/gallery-42.jpg" width="540" height="720" alt="Galería 42">
-    <img src="assets/images/gallery/gallery-43.jpg" width="540" height="720" alt="Galería 43">
-    <img src="assets/images/gallery/gallery-44.jpg" width="540" height="720" alt="Galería 44">
-    <img src="assets/images/gallery/gallery-45.jpg" width="1080" height="720" alt="Galería 45">
-    <img src="assets/images/gallery/gallery-16.jpg" width="540" height="720" alt="Galería 16" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-17.jpg" width="540" height="720" alt="Galería 17" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-18.jpg" width="540" height="720" alt="Galería 18" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-19.jpg" width="540" height="720" alt="Galería 19" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-20.jpg" width="540" height="720" alt="Galería 20" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-21.jpg" width="540" height="720" alt="Galería 21" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-22.jpg" width="540" height="720" alt="Galería 22" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-23.jpg" width="540" height="720" alt="Galería 23" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-24.jpg" width="540" height="720" alt="Galería 24" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-25.jpg" width="540" height="720" alt="Galería 25" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-26.jpg" width="540" height="720" alt="Galería 26" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-27.jpg" width="540" height="720" alt="Galería 27" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-28.jpg" width="540" height="720" alt="Galería 28" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-29.jpg" width="540" height="720" alt="Galería 29" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-30.jpg" width="540" height="720" alt="Galería 30" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-39.jpg" width="540" height="720" alt="Galería 39" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-40.jpg" width="540" height="720" alt="Galería 40" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-41.jpg" width="540" height="720" alt="Galería 41" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-42.jpg" width="540" height="720" alt="Galería 42" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-43.jpg" width="540" height="720" alt="Galería 43" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-44.jpg" width="540" height="720" alt="Galería 44" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-45.jpg" width="1080" height="720" alt="Galería 45" aria-hidden="true">
-  </div>
+<!-- CONTACTO -->
+<section class="section contact" id="contacto">
+  <span class="section-emoji">📱</span>
+  <h2>¿Tienes alguna duda?</h2>
+  <p>Contacta a Ale para cualquier información de la fiesta.</p>
+  <a href="#" id="contactLink" class="main-button">
+    Contactar por WhatsApp
+  </a>
 </section>
 
-<section id="contacto" class="section split">
-  <div class="split-text">
-    <span class="icon-badge icon-badge-img reveal">
-      <img src="assets/icons/contacto.png" alt="Contacto">
-    </span>
-    <h2 class="reveal">Contáctanos</h2>
-    <p class="reveal">Si tienes alguna duda, no dudes en escribirnos.</p>
-    <div class="contact-buttons reveal">
-      <a class="btn btn-outline" href="https://wa.me/56978817104" target="_blank" rel="noopener">Contactar a Novia</a>
-      <a class="btn btn-outline" href="https://wa.me/56963095265" target="_blank" rel="noopener">Contactar a Novio</a>
-    </div>
-  </div>
-  <div class="split-media reveal">
-    <img src="assets/images/contacto.jpg?v=2" alt="Central de invitados" loading="lazy">
-  </div>
-</section>
-
-<section id="faq" class="section alt-bg">
-  <div class="section-heading reveal">
-    <span class="icon-badge icon-badge-img">
-      <img src="assets/icons/faq.png" alt="FAQ">
-    </span>
-    <h2>Preguntas frecuentes</h2>
-  </div>
-
-  <div class="accordion reveal">
-    <div class="accordion-item">
-      <button class="accordion-trigger">¿Hay estacionamiento disponible?<span class="chevron">⌄</span></button>
-      <div class="accordion-panel"><p>Sí, hay estacionamiento disponible para todos los invitados.</p></div>
-    </div>
-    <div class="accordion-item">
-      <button class="accordion-trigger">¿Pueden asistir niños?<span class="chevron">⌄</span></button>
-      <div class="accordion-panel"><p>No, es una celebración pensada solo para adultos.</p></div>
-    </div>
-    <div class="accordion-item">
-      <button class="accordion-trigger">¿Puedo llevar acompañante?<span class="chevron">⌄</span></button>
-      <div class="accordion-panel"><p>Solo pueden asistir las personas indicadas en tu invitación.</p></div>
-    </div>
-  </div>
-</section>
-
-<!--
-<section id="galeria" class="section-carousel">
-  <div class="carousel-track">
-    <img src="assets/images/gallery/gallery-31.jpg" width="540" height="720" alt="Galería 31">
-    <img src="assets/images/gallery/gallery-32.jpg" width="540" height="720" alt="Galería 32">
-    <img src="assets/images/gallery/gallery-33.jpg" width="480" height="720" alt="Galería 33">
-    <img src="assets/images/gallery/gallery-34.jpg" width="540" height="720" alt="Galería 34">
-    <img src="assets/images/gallery/gallery-35.jpg" width="540" height="720" alt="Galería 35">
-    <img src="assets/images/gallery/gallery-36.jpg" width="1087" height="720" alt="Galería 36">
-    <img src="assets/images/gallery/gallery-37.jpg" width="540" height="720" alt="Galería 37">
-    <img src="assets/images/gallery/gallery-38.jpg" width="540" height="720" alt="Galería 38">
-    <img src="assets/images/gallery/gallery-39.jpg" width="540" height="720" alt="Galería 39">
-    <img src="assets/images/gallery/gallery-40.jpg" width="540" height="720" alt="Galería 40">
-    <img src="assets/images/gallery/gallery-41.jpg" width="540" height="720" alt="Galería 41">
-    <img src="assets/images/gallery/gallery-42.jpg" width="540" height="720" alt="Galería 42">
-    <img src="assets/images/gallery/gallery-43.jpg" width="540" height="720" alt="Galería 43">
-    <img src="assets/images/gallery/gallery-44.jpg" width="540" height="720" alt="Galería 44">
-    <img src="assets/images/gallery/gallery-45.jpg" width="1080" height="720" alt="Galería 45">
-    <img src="assets/images/gallery/gallery-31.jpg" width="540" height="720" alt="Galería 31" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-32.jpg" width="540" height="720" alt="Galería 32" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-33.jpg" width="480" height="720" alt="Galería 33" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-34.jpg" width="540" height="720" alt="Galería 34" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-35.jpg" width="540" height="720" alt="Galería 35" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-36.jpg" width="1087" height="720" alt="Galería 36" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-37.jpg" width="540" height="720" alt="Galería 37" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-38.jpg" width="540" height="720" alt="Galería 38" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-39.jpg" width="540" height="720" alt="Galería 39" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-40.jpg" width="540" height="720" alt="Galería 40" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-41.jpg" width="540" height="720" alt="Galería 41" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-42.jpg" width="540" height="720" alt="Galería 42" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-43.jpg" width="540" height="720" alt="Galería 43" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-44.jpg" width="540" height="720" alt="Galería 44" aria-hidden="true">
-    <img src="assets/images/gallery/gallery-45.jpg" width="1080" height="720" alt="Galería 45" aria-hidden="true">
-  </div>
-</section>
--->
-
+<!-- PIE DE PÁGINA -->
 <footer>
-  <p class="script-accent footer-name">Nico &amp; Nathi</p>
-  <p class="script-accent footer-date">12 de diciembre de 2026</p>
+  <div>🐾 🦴 🐾</div>
+  <h2>¡Con mucho amor, Pufy!</h2>
+  <p>14 añitos de amor, travesuras y felicidad.</p>
+  <p>14 de junio de 2027</p>
 </footer>
 
-<script src="js/script.js?v=34"></script>
+<script src="js/script.js"></script>
+
 </body>
 </html>
